@@ -1,0 +1,9 @@
+:root {
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: #000; overflow: hidden; }
+#stage { position: relative; height: 100dvh; overflow: hidden; touch-action: none; cursor: grab; }
+#stage:active { cursor: grabbing; }
+#stage canvas { position: absolute; inset: 0; display: block; }
+#message { position: absolute; inset: auto 0 24px; text-align: center; color: #d8c4cc; font: 13px ui-monospace, Menlo, monospace; }
