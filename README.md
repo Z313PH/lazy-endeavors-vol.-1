@@ -20,6 +20,10 @@ npm run build
 
 URL options: `?glyphs=24000` (6,000 to 120,000), `?dpr=1.5` (render sharpness; 2 for recording), `?seed=3` (another flower), `?t=25` (freeze at a second).
 
+## Publishing
+
+Every push to `main` builds the site and publishes it to https://z313ph.github.io/lazy-endeavors-vol.-1/ (`.github/workflows/deploy.yml`).
+
 ## Layout
 
 | Path | Responsibility |
